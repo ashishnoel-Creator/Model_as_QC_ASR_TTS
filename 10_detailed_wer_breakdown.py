@@ -5,8 +5,9 @@ import pandas as pd
 import re
 
 # --- Configuration ---
-METADATA_FILE = "metadata_v1.jsonl"
-TRANSCRIPTS_DIR = "transcripts_v1"
+# --- Configuration ---
+METADATA_FILE = "metadata_v2.jsonl"
+TRANSCRIPTS_DIR = "transcripts_v2"
 OUTPUT_CSV = "detailed_wer_breakdown.csv"
 
 # Models to analyze
@@ -23,7 +24,7 @@ def normalize_text(text):
 def get_transcript_text(source, file_id):
     """Retrieve text for a given source and file_id."""
     if source == "Gold Standard":
-        path = f"gold_transcripts_v1/{file_id}.txt"
+        path = f"gold_transcripts/{file_id}.txt"
         if os.path.exists(path):
             with open(path, 'r', encoding='utf-8') as f:
                 return normalize_text(f.read())
