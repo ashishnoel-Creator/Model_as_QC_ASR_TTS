@@ -2,7 +2,7 @@ import assemblyai as aai
 import os
 
 # Key
-aai.settings.api_key = os.getenv("ASSEMBLYAI_API_KEY", "ddaff26e58894c83a5e1be7013dbb263")
+aai.settings.api_key = os.getenv("ASSEMBLYAI_API_KEY")
 
 AUDIO_FILE = "raw_audio_v1/bengali_9ee37c58.wav"
 

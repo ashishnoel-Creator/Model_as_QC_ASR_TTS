@@ -3,7 +3,8 @@ import os
 import time
 import json
 
-API_KEY = "QHw5LyAWqfZSgCocuTbNRVIOIHOddGj0"
+import os
+API_KEY = os.getenv("SPEECHMATICS_API_KEY")
 AUDIO_FILE = "raw_audio_v1/bengali_9ee37c58.wav"
 BASE_URL = "https://asr.api.speechmatics.com/v2"
 

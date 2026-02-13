@@ -3,7 +3,7 @@ import os
 import json
 
 # Key from the codebase
-API_KEY = os.getenv("DEEPGRAM_API_KEY", "0cc4494e94ebba8686846414ed437c4dcb4fc8f3")
+API_KEY = os.getenv("DEEPGRAM_API_KEY")
 AUDIO_FILE = "raw_audio_v1/bengali_9ee37c58.wav"
 
 def test_config(model, language):

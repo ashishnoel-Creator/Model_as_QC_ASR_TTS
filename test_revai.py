@@ -3,7 +3,8 @@ import os
 import time
 import json
 
-API_KEY = "02TDSF4K9omoJ_sgkMV1cyra7ZQ4zVtfsh-zb44EkR0sFZZhbk-Cqbza5yLaB9-Nm4WviCrNxQiR-8ZIZo4BGpQeQBzLI"
+import os
+API_KEY = os.getenv("REVAI_API_KEY")
 AUDIO_FILE = "raw_audio_v1/bengali_9ee37c58.wav"
 BASE_URL = "https://api.rev.ai/speechtotext/v1"
 
