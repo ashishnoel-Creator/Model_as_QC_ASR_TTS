@@ -1,0 +1,92 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:08",
+        "speaker": "Speaker A",
+        "text": " সুবর সকাল ভাই আমি আপনাকে কল করছে আজিক পরণ্চল থেকে আমি কিছে দিন আজে আপনাদের ফেকে একটা কম্পুটা নিয়ে ছিলাম",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:08",
+        "end": "00:00:38",
+        "speaker": "Speaker A",
+        "text": " এখন কম্ম্যুটারতাতে একটু প্রভ্লেম করছে আমি জারিনা কি কি হোয়েছে কিন্তু আমি কম্ম্যুটারতাতে চালো করতে পারছে না আপন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:38",
+        "end": "00:00:45",
+        "speaker": "Speaker A",
+        "text": " হে আমি পায় সাপলা এটা কো ভালো বাবে চেক করে দেখেছি সব কিছু ঠিক আয়ছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:45",
+        "end": "00:01:15",
+        "speaker": "Speaker A",
+        "text": " কিন্তু এটা এরপর আন হোচে না আমি যখনি চালু করার বাটার টাই ক্লিক করছে এরপর এটা আযাস করছে দু তিন বার বিপ বিপ করে এরপর অটমটিক",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:15",
+        "end": "00:01:58",
+        "speaker": "Speaker A",
+        "text": "",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:58",
+        "end": "00:02:28",
+        "speaker": "Speaker A",
+        "text": " আপনি যে ভাবে বল্লেন আমি মাত্র যোপ্যেসের লাইনটা চেক করার পর আমি পূছ্তে পারলাম যে আমার যোপ্যেসের লাইনটা হচো ঠেক ব",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:28",
+        "end": "00:02:35",
+        "speaker": "Speaker A",
+        "text": " আমার বর্ত্বমানে উইন্দোজ টেন্চোন্স হাটি টুবিত",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:35",
+        "end": "00:03:00",
+        "speaker": "Speaker A",
+        "text": " আছে আমি কম্পুডেরটা আপনে দোকানে নিয়াস ছিতাও",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:02",
+        "end": "00:03:04",
+        "speaker": "Speaker A",
+        "text": " আছে থিক আছে আছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:04",
+        "end": "00:03:04",
+        "speaker": "Speaker A",
+        "text": " ক্ষেষ ক্ষেষ",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

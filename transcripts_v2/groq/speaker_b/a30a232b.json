@@ -1,0 +1,83 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:22",
+        "speaker": "Speaker B",
+        "text": " আপনি অপোষে আমি সালাচো করে আপটা কমপিটো কখন দেখে সমস্রতা দিছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:22",
+        "end": "00:00:39",
+        "speaker": "Speaker B",
+        "text": " আপনি আপনার power supply বা যখিন দেখানে আপনার computer টাকে আপনার electricity পাছে কিনা",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:52",
+        "end": "00:01:04",
+        "speaker": "Speaker B",
+        "text": " আছে তাহলে কে আপনে আমাদের কম্পেটোরে সাথে কোন ধরণে যুপিয়েস বা আইপিয়েস একলা নিয়েছিলেন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:04",
+        "end": "00:01:21",
+        "speaker": "Speaker B",
+        "text": " আপনি আপনি কাছ করেন এক পূলে আবার লাগে দেখেন যে সেটা থিং ভাবে কাছ করছে ইনা",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:21",
+        "end": "00:01:58",
+        "speaker": "Speaker B",
+        "text": "",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:58",
+        "end": "00:02:28",
+        "speaker": "Speaker B",
+        "text": " আপন্তে আপনে আপনে কাছ করনে কর আ বুইন্ডোসায় জে ভাষন থে সেটে কো বলতে বর্বে তহল আমে বুছে জন্যে পরিংচ্ছি আপনে কাছ ক�",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:28",
+        "end": "00:02:58",
+        "speaker": "Speaker B",
+        "text": " আপনার Windows 10 চোলছে আছে তিকাছে যেওতো আপনার UPS লাইনটা ঠিক করে লাগান হচ্ছিরো না হয় তোবা এর উকম হয়তে পারে যেওতো আপনার UPS লাইনট",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:58",
+        "end": "00:02:59",
+        "speaker": "Speaker B",
+        "text": " কোড়ান?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:00",
+        "end": "00:03:02",
+        "speaker": "Speaker B",
+        "text": " হাহাহায়, আপডে আমাদে দোপনিন এসে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

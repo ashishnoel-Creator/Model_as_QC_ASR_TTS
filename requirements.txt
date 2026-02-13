@@ -1,0 +1,12 @@
+pandas
+requests
+pydub
+jiwer
+openai
+google-cloud-speech
+soundfile
+noisereduce
+numpy
+assemblyai
+python-dotenv
+# sarvamai  # Uncomment if available on PyPI, otherwise install manually

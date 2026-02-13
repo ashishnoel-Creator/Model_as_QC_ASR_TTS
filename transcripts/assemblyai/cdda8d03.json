@@ -1,0 +1,155 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:02",
+        "speaker": "Speaker A",
+        "text": "हलो काशेम भाई क्या हुस्ता?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:02",
+        "end": "00:00:05",
+        "speaker": "Speaker B",
+        "text": "जी भाई बालों भाई सुनलाम आपने ना.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:05",
+        "end": "00:00:08",
+        "speaker": "Speaker A",
+        "text": "की विगधो इपाछ बासार दूरा मुर्गीर खा.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:08",
+        "end": "00:00:13",
+        "speaker": "Speaker B",
+        "text": "मार करता हैं है है है है है तो की भाबे सहाजी गुदा करें जा पोड़ता बारे आपे?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:13",
+        "end": "00:00:17",
+        "speaker": "Speaker A",
+        "text": "भाई आमी अहने ही मुर्गीर फार्मेर या करते च.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:26",
+        "end": "00:00:28",
+        "speaker": "Speaker B",
+        "text": "आमी तो देशी मुर्गी पालते.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:28",
+        "end": "00:00:32",
+        "speaker": "Speaker A",
+        "text": "चेता सी देशी मुर्गीरार की फार्म खुलते चेता सी तो आपनी कौन डा करें?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:34",
+        "end": "00:00:45",
+        "speaker": "Speaker B",
+        "text": "आमी हो छे जा अमी तो अनंग कुलाई एक साथे कोरें देशी प्लास फार्मेर साधा कुला मिलाया करें सब सबला एक साथे मिलाय.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:52",
+        "end": "00:00:55",
+        "speaker": "Speaker A",
+        "text": "नुतुन-नुतुन तो इक्टो अलपो-बाजेट दे शूरू करते जाई।.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:55",
+        "end": "00:00:57",
+        "speaker": "Speaker B",
+        "text": "अच्छा-अच्छा-अच्छा, आपता निजे सो जागा आसे?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:58",
+        "end": "00:01:00",
+        "speaker": "Speaker A",
+        "text": "आमार काजी पूरे जागा आसे, आमार.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:01",
+        "end": "00:01:02",
+        "speaker": "Speaker B",
+        "text": "निजे सो जागा आसे?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:02",
+        "end": "00:01:03",
+        "speaker": "Speaker A",
+        "text": "आ, निजे सो जागा.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:03",
+        "end": "00:01:51",
+        "speaker": "Speaker B",
+        "text": "अच्छा-� अच्छा, अच्छा, तो से ही खरस करर परे, किन्टो होच्छे जे आपता रास्ट-रास्ट मुर्गीर फार्में दिगे आ जाबे? मुर्गीर फार्में ने एकका बिशल खरस ही, गिंटो इता? मिझेर निझे तो एसा तो मरने पाल.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:51",
+        "end": "00:01:53",
+        "speaker": "Speaker A",
+        "text": "जाला हा मी आपा तो तो चार-पास्छो.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:53",
+        "end": "00:02:48",
+        "speaker": "Speaker B",
+        "text": "एरो रुपम चाहिता है आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-आस्ट-� अपनी निकोतर्स्तो जे प्रानी संपोर्ट महत्यना लय अथे, से महत्यना लय जाबें गिय आपने पोलबें जे आपने एकर फाम दीते चाँछें तो उरा होछे जे आपने के एक नियम कानुनेर किछो कागश पर्छ दीबे किभाबे परबें से प्ल अच्छा.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:54",
+        "end": "00:02:58",
+        "speaker": "Speaker A",
+        "text": "भाई तेला अपना अभारी टू नामबर्टा देन, आमी उदानुदे साथी टू कौंटेक होते हैं.",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

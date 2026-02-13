@@ -1,0 +1,65 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:05",
+        "speaker": "Speaker B",
+        "text": " আমি আসলে কোকন কাওকে বুলি নি তিন্তু কি বাগো গলো পূস্তে পারিছিন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:05",
+        "end": "00:00:08",
+        "speaker": "Speaker B",
+        "text": " অবশ্যা আমার একটা পুরতন ফন ছিলো যেটা কিছো দিন আকে চুডি হয়ি গিয়েছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:35",
+        "end": "00:00:42",
+        "speaker": "Speaker B",
+        "text": " হ্যায় আমার একান্ডে সাথে কাট ছিলো কাটটা বর্তো বন আমার হাতে আথে আমি এটা আমার ঵ালেটে রাখি সক্ষমান।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:42",
+        "end": "00:00:52",
+        "speaker": "Speaker B",
+        "text": " নাম কাটটা ভ্লক করতে হবে নাই কিন্তো আমার একাউন্টা ভ্লক করলে হোয়ে যারে কারণ কাটটা আমি নিজি যে উস্যে হেনে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:12",
+        "end": "00:01:14",
+        "speaker": "Speaker B",
+        "text": " হেহে অবশ্যাই তাহলে দুতাই ভ্লক করিদিন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:14",
+        "end": "00:01:19",
+        "speaker": "Speaker B",
+        "text": " আর আমার কখন আতনাদের ব্রান্টি আস্থে হবে অটাও আমকে একটু ব্লে দিন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:19",
+        "end": "00:01:28",
+        "speaker": "Speaker B",
+        "text": " কেকে অছে তা হলে আমি আছ কে ছুলে আজ",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

@@ -1,0 +1,173 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:03",
+        "speaker": "Speaker B",
+        "text": " হলো স্ট্রামলেকো এতে কি মাযাবি ফেশন?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:09",
+        "end": "00:00:14",
+        "speaker": "Speaker B",
+        "text": " জি আপনাদের এখানে ঵িংটের কলেকশন কি কি আছে? অন্তে কলেকশন কে এশেত্সে এখনা?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:14",
+        "end": "00:00:39",
+        "speaker": "Speaker B",
+        "text": " আমার কিছু স্যেটার আ জাকেট লগে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:39",
+        "end": "00:00:45",
+        "speaker": "Speaker B",
+        "text": " আখন সেগুলা হচ্ছে আপনাদের পেজে জি পিক্চের গুলা দিক্সি এগুলে ইনাকে আরো কোনো কিছু আস্তে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:45",
+        "end": "00:01:05",
+        "speaker": "Speaker B",
+        "text": " আপনাদের পের যেতো সব কলেকশন আমি ছেলে বাচাদের ই দেখ্লা মে বাচাদের কোন কলেকশন এখন আসে নে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:05",
+        "end": "00:01:20",
+        "speaker": "Speaker B",
+        "text": " আছার মিইদের আপনাতে এখানে মিইদের জাকেট আ বেবো আমনি মিমেন কলেশনে ওটো পেজে দেখলাম না",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:20",
+        "end": "00:01:50",
+        "speaker": "Speaker B",
+        "text": "",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:50",
+        "end": "00:02:00",
+        "speaker": "Speaker B",
+        "text": " আপনাদের আমিয়তে অন্লাইনে জিগুলা জিকিচ্ছের গুলা আয়তে ওইগুলা দিয়ে অরেয় করত্তাবে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:00",
+        "end": "00:02:05",
+        "speaker": "Speaker B",
+        "text": " এছেরা নোতন কলেক্ষন আস্কে কতু কাবে নেদে নোতন কলেক্ষন আস্কে?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:11",
+        "end": "00:02:13",
+        "speaker": "Speaker B",
+        "text": " আছে, অন্লাইনে আপনাদের শোরম আস্কে?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:16",
+        "end": "00:02:17",
+        "speaker": "Speaker B",
+        "text": " কোথায়?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:17",
+        "end": "00:02:23",
+        "speaker": "Speaker B",
+        "text": " এক তি আউট্যেট আপনে লানেই",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:23",
+        "end": "00:02:30",
+        "speaker": "Speaker B",
+        "text": " অন্লাইন ওডের কোলে কতো দিনে মদ্দে পালা জেবা",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:30",
+        "end": "00:02:40",
+        "speaker": "Speaker B",
+        "text": " ধাকার বাইরে ওডের ওক্ষন আস্তে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:40",
+        "end": "00:02:46",
+        "speaker": "Speaker B",
+        "text": " দাকার বাইরে অড়ের কোলে কতো দিন লাগে আস্তে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:46",
+        "end": "00:02:54",
+        "speaker": "Speaker B",
+        "text": " সাথ প্রকে আদিন লাগে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:54",
+        "end": "00:02:58",
+        "speaker": "Speaker B",
+        "text": " কোনো সমোশা হোলে এটি কি ফিরক দার আপশন আসা",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:58",
+        "end": "00:03:01",
+        "speaker": "Speaker B",
+        "text": " ঠিক আছে দাম",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:01",
+        "end": "00:03:06",
+        "speaker": "Speaker B",
+        "text": " ঠিক আছে সুমামা লেখনে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

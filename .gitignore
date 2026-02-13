@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.DS_Store
+
+# Archive
+archive/
+
+# Logs
+*.log
+
+# Audio Files (Uncomment if you want to exclude them)
+# raw_audio/
+# raw_audio_v2/
+# processed_audio_v2/
+# final_audio/
+
+# Keys and Secrets
+google_key.json
+
+# IDE
+.vscode/
+.idea/

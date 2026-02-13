@@ -1,0 +1,299 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:03",
+        "speaker": "Speaker B",
+        "text": " মালেকুম সালাম",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:03",
+        "end": "00:00:13",
+        "speaker": "Speaker B",
+        "text": " জি মেম, এটা আজ কোযানে হস্পিটাল আমি আপনে কে কি ভাবে শাহাজো কোটে পাডি?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:13",
+        "end": "00:00:25",
+        "speaker": "Speaker B",
+        "text": " মেম, মারজিনা মেম আছকে ছুটিতে আছে, উনি অন্কে কাল্কে ছারা এবেরেবের পাবেন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:25",
+        "end": "00:00:37",
+        "speaker": "Speaker B",
+        "text": " এক জন আমাদের প্রফেশনাল ডক্টে আছে উনি হচ্ছে ফাইম ফাইসার",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:37",
+        "end": "00:00:41",
+        "speaker": "Speaker B",
+        "text": " ডক্টে ফাইম ফাইসার",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:41",
+        "end": "00:00:48",
+        "speaker": "Speaker B",
+        "text": " জি অনার এপ্রেটমেট আছকে পাবেন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:48",
+        "end": "00:00:56",
+        "speaker": "Speaker B",
+        "text": " উনি হচ্ছে তিনটা থেকে সাটটা বোজন্ত বোশান",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:56",
+        "end": "00:01:06",
+        "speaker": "Speaker B",
+        "text": " মহিলা ডক্ট্র আছে আরিফা বিল্লা",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:06",
+        "end": "00:01:12",
+        "speaker": "Speaker B",
+        "text": " না মেম উনি আজ কে এবলে বোজান",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:18",
+        "end": "00:01:19",
+        "speaker": "Speaker B",
+        "text": " না মেম",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:19",
+        "end": "00:01:23",
+        "speaker": "Speaker B",
+        "text": " জি জি",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:23",
+        "end": "00:01:24",
+        "speaker": "Speaker B",
+        "text": " জি মেম",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:24",
+        "end": "00:01:29",
+        "speaker": "Speaker B",
+        "text": " সকাল বল্তে আপনি দুকরে তিকুমি",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:29",
+        "end": "00:01:31",
+        "speaker": "Speaker B",
+        "text": " মনিমনি দুটা থেকে ছাটা বজন্তো",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:31",
+        "end": "00:01:32",
+        "speaker": "Speaker B",
+        "text": " বস",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:32",
+        "end": "00:01:42",
+        "speaker": "Speaker B",
+        "text": "",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:42",
+        "end": "00:01:53",
+        "speaker": "Speaker B",
+        "text": " জিমেম মেডিসন এর মহিলা ডক্টর আছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:53",
+        "end": "00:01:58",
+        "speaker": "Speaker B",
+        "text": " জিমেম আছে কে আপনি",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:02",
+        "end": "00:02:09",
+        "speaker": "Speaker B",
+        "text": " আইশা ঘাতু",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:09",
+        "end": "00:02:15",
+        "speaker": "Speaker B",
+        "text": " জিমেম",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:15",
+        "end": "00:02:21",
+        "speaker": "Speaker B",
+        "text": " আছ্ছ মেম আমে আপনে কে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:21",
+        "end": "00:02:25",
+        "speaker": "Speaker B",
+        "text": " নামবা লাগে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:25",
+        "end": "00:02:31",
+        "speaker": "Speaker B",
+        "text": " দেন হোছ নাম লাগে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:31",
+        "end": "00:02:33",
+        "speaker": "Speaker B",
+        "text": " জি মেম, বলিন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:38",
+        "end": "00:02:40",
+        "speaker": "Speaker B",
+        "text": " ওকে মেম",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:40",
+        "end": "00:02:42",
+        "speaker": "Speaker B",
+        "text": " আঠি",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:42",
+        "end": "00:02:44",
+        "speaker": "Speaker B",
+        "text": " জি মেম, নাব্বাটা দিলে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:44",
+        "end": "00:02:46",
+        "speaker": "Speaker B",
+        "text": " মধের এপাটমেন্টের",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:46",
+        "end": "00:02:48",
+        "speaker": "Speaker B",
+        "text": " এক কুলি",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:48",
+        "end": "00:02:50",
+        "speaker": "Speaker B",
+        "text": " কমপলিট হয়ে যেবে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:52",
+        "end": "00:02:54",
+        "speaker": "Speaker B",
+        "text": " ০০",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:54",
+        "end": "00:02:56",
+        "speaker": "Speaker B",
+        "text": " কাইক কোর",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:56",
+        "end": "00:03:14",
+        "speaker": "Speaker B",
+        "text": " 9328140 আছে মেম আপনে এপাটমেন্টি সম্পন্ন হয়েছে আপ আর কন কিছু আপনে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

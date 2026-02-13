@@ -1,0 +1,74 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:25",
+        "speaker": "Speaker B",
+        "text": "হ্যালো হ্যাঁ হাবিরুল বলছো এই তো আছি এই চলছি তো গতকাল তো বাংলাদেশের একটা খেলা ছিল তো আমি ব্যস্ততার কারণে খেলাটা দেখতে পারি নাই তো আমি তো জানি যে তুমি খেলার উপর কি ধরনের তুমি আসক্তি রাখো বা খেলার নিউজ টিউজের তুমি সবকিছু ওই যে তুমি জেনে রাখো সংবাদ ব্যাপারে তুমি ভালো করে জানো না",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:25",
+        "end": "00:00:50",
+        "speaker": "Speaker B",
+        "text": "একটু বিস্তারিত বলতে পারবো আজকে গতকালকে কি ধরনের খেলা হয়েছে।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:50",
+        "end": "00:01:15",
+        "speaker": "Speaker B",
+        "text": "আচ্ছা আচ্ছা।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:15",
+        "end": "00:01:40",
+        "speaker": "Speaker B",
+        "text": "আচ্ছা।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:40",
+        "end": "00:02:05",
+        "speaker": "Speaker B",
+        "text": "বুঝতে পেরেছি। আচ্ছা।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:05",
+        "end": "00:02:30",
+        "speaker": "Speaker B",
+        "text": "হ্যাঁ।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:30",
+        "end": "00:02:55",
+        "speaker": "Speaker B",
+        "text": "বুঝতে পেরেছি আচ্ছা তুমি অনেক ভালো একটা কারো বা দিদি আছো।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:55",
+        "end": "00:03:09",
+        "speaker": "Speaker B",
+        "text": "অত্যন্ত ধন্যবাদ জানাচ্ছি তোমাকে আমাকে কেমন একটা এত খেলা টেলা বিষয়ে জানানোর জন্য ঠিক আছে তাহলে তোমার সাথে পরে দেখা হবে।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

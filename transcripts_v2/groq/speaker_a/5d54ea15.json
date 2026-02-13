@@ -1,0 +1,92 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:29",
+        "speaker": "Speaker A",
+        "text": " আপনা কে কি ভাবে আমি সুভিদে দিতে পরা আপনি বলনে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:30",
+        "end": "00:01:00",
+        "speaker": "Speaker A",
+        "text": " অবশ্রে আপনাকে আমাকে কিছু তোথ্য দিয়ে সাঁচো করতে হবে তো আপনার নামটা জদি বলেন তাহলে আমি দেখছে আর একন নামটা জদি বলেন ",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:00",
+        "end": "00:01:10",
+        "speaker": "Speaker A",
+        "text": " আপনার আকাউন্তে থেকে আমি দেখছি সংকাপ বেলায় আপনার প্রায় দসাজের টাকান প্রান্জিক্ষন হোয়েছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:10",
+        "end": "00:01:58",
+        "speaker": "Speaker A",
+        "text": "",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:58",
+        "end": "00:02:28",
+        "speaker": "Speaker A",
+        "text": " আপনার নিদ্দিষ্টো সময় মুদ্ধে আপনি আপনার জতো গুলা তথ্য আছে জামন আপনার নিশ্যনার আইডি কার্ট বেংকের চেক তারপর জতো জতো",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:28",
+        "end": "00:02:40",
+        "speaker": "Speaker A",
+        "text": " আছে তিকাছে কিন্তু আপনার একাউন্টা যদি আমি ভ্লব করে দিছে আপনি কাটটা ব্যাভ্যর করতে পারবের না",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:40",
+        "end": "00:02:47",
+        "speaker": "Speaker A",
+        "text": " তো সেটা দুখিত করতে করতে যে আপটার পুরো একনটি আমার ভ্লাক করে রাখতে হবে এখন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:47",
+        "end": "00:02:53",
+        "speaker": "Speaker A",
+        "text": " তো আমি কে সেয় না যে আগাবো যে আপনে কাট্ট আমার ব্লাক করে দিছে তাহলে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:53",
+        "end": "00:03:07",
+        "speaker": "Speaker A",
+        "text": " আছে আপনি যতো ধরোত সম্ভাব আপনি আমাদে প্রাংচের মধে ইশে ইটি কথা বলে জন্যে আছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:07",
+        "end": "00:03:14",
+        "speaker": "Speaker A",
+        "text": " আরাইটা",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

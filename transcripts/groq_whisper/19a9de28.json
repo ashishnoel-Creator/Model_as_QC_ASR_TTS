@@ -1,0 +1,128 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:06",
+        "speaker": "Speaker A",
+        "text": " এমে আছুরনর আরও হালা এথি আনত�аласьে নীলানি পাংডি",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:06",
+        "end": "00:00:11",
+        "speaker": "Speaker B",
+        "text": " এতো ভাই ভালা আছি, সুনলাম ভাই আপনে নাকি যে মাসের ব্যাপ্ষা করেন, ইলিস মাসের ব্যাপ্ষা?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:11",
+        "end": "00:00:21",
+        "speaker": "Speaker A",
+        "text": " হে হে হে আমি এই জে ধরনা যে বিগত ছাই মাস ধরি আমি এই ভ্যাপশাটার সাথে জোরিতে আছি তো বলো আজকে কি করে মনকল আমান",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:21",
+        "end": "00:00:28",
+        "speaker": "Speaker B",
+        "text": " আমি ও মাস খান্দে বেকার আসি তো আমার হাতে কিসু টাকা পয়শা আসি তো ভাবতাসে কোনেকটা বেপশা শুরু করিয়ার কি",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:28",
+        "end": "00:00:43",
+        "speaker": "Speaker B",
+        "text": " আছা আমার সাথে তো ব্যাপ্ষন নয় অবশে ব্যাপ্ষনটা নিজেতেকে করতো আবে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:43",
+        "end": "00:00:49",
+        "speaker": "Speaker A",
+        "text": " তো বিশাটা হচ্ছে তুমি কোথা কার ইলিশ নিয় ব্যাপ্ষক করা শুরু করো করো ইলিশ তো অনেক জাগে পা঵া জে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:49",
+        "end": "00:01:19",
+        "speaker": "Speaker A",
+        "text": " আছে আছে পদ্ধা রিলিশ নিয় শুরু করতে চাই",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:19",
+        "end": "00:01:25",
+        "speaker": "Speaker A",
+        "text": " না পতি তিনি তমা নিলাম করের মাঝিরা রাতে বেলে মাছ থরে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:25",
+        "end": "00:01:27",
+        "speaker": "Speaker B",
+        "text": " মাছ কে আমান লেখয়াগায়?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:27",
+        "end": "00:01:36",
+        "speaker": "Speaker A",
+        "text": " পাধা রিলিস পুরা বালনাদেশের মুদ্যে যে বাহিরে ওয়ে বাহিরে দেশগুলোর মধ্যোতে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:36",
+        "end": "00:02:09",
+        "speaker": "Speaker A",
+        "text": "",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:09",
+        "end": "00:02:39",
+        "speaker": "Speaker A",
+        "text": " আছা, সেকেছে হচ্ছে তুমি মাহাকাটে যোদি যাও, সেকেছে ওইখানে দেখবা যে একটা ট্রাক স্টেন্ড আসে, ওইখানে অনেক মানুষাসে, �",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:39",
+        "end": "00:03:09",
+        "speaker": "Speaker A",
+        "text": " কেনবো একানে তো কোন আইডিযা নিয়ান করে তোমার হচ্ছে যে তুমি কখন সে মাস্টা কিন্তে সে তেকে যে সে যে তো তুমি সকালে কি�",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:09",
+        "end": "00:03:29",
+        "speaker": "Speaker A",
+        "text": " আমা বার্তা থাকে আছা ভাই আপনি যা যদি এক দিন ফ্রি থাকেন তাহল আমা সাথ এক দিন চুলতে বার্তা এন তাহলে গ্রাউন লে঵লে যে এক বার",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

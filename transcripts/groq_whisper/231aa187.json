@@ -1,0 +1,101 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:03",
+        "speaker": "Speaker B",
+        "text": " হলো আপনি কি দারাজের সুইট আর্মান সব তেকে বলছেন?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:04",
+        "end": "00:00:07",
+        "speaker": "Speaker A",
+        "text": " যে যে যে আমি সুইট আর্মান সব তেকে বলছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:07",
+        "end": "00:00:37",
+        "speaker": "Speaker B",
+        "text": " যে আপনার যাত তেকে একটা যা কিন ছিলা মানি দারা যে আপনার যাটা আসে স্টোর ও এখান তেকে আমি একটা প্রোডাক কিন ছিলা দুইটা ওডার ",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:37",
+        "end": "00:00:52",
+        "speaker": "Speaker A",
+        "text": " আমার নামবার হচ্ছে 0197045970 আরামার ওডার নামবার হচ্ছে 22145649",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:52",
+        "end": "00:00:57",
+        "speaker": "Speaker A",
+        "text": " আছে থিকাছে এটো সময় দেন আমি চেক করে বুলছে বিশাটাগে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:57",
+        "end": "00:01:27",
+        "speaker": "Speaker A",
+        "text": " আছে ঠিকা সে আমাদের যে সিস্টেম আছে সেসে সিস্টেমর মধ্য আমি দেখতে পারছে যে আপনা দুটা আডাট ছেলো কিন্তো আপনি রিসিপ ক�",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:27",
+        "end": "00:01:40",
+        "speaker": "Speaker A",
+        "text": "",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:40",
+        "end": "00:02:10",
+        "speaker": "Speaker A",
+        "text": " আপনি নামবাটা দিশে তখন আমি এখানে ফন দিলাম আপনা আছে ঠিকে ছে আপনি নামবাটা দিয়ে ছে ইনামবার মন্তো কথা বলো জন্ন দিয়ে ছে ",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:10",
+        "end": "00:02:40",
+        "speaker": "Speaker A",
+        "text": " ধরন লায়ে দুই তিন দিন সময় নিবো আমাদের সব গুলা স্টাক এই গুলা দেখার বা দেখে আমরা জাচে বাচে করে আপনার জুদি প্রডাক্টা আ�",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:40",
+        "end": "00:02:44",
+        "speaker": "Speaker A",
+        "text": " একটা থাড পাটি দে আপটি পেমন করেছে সেকে দোষ কার্চো দিবসের মদ্দে কিন্তো সেটা পাঠে দোহবে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:44",
+        "end": "00:03:07",
+        "speaker": "Speaker A",
+        "text": " আতো বেশি আওশে অন্লাইন পেমিন্টের কেছে ধরনা জে জেওতো আপার একটা থার্ট পাটি দে আপটি পেমিন্ট করেছেন সেগুলা হোছে জে ",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

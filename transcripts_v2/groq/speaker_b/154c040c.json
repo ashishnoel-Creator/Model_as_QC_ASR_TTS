@@ -1,0 +1,119 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:03",
+        "speaker": "Speaker B",
+        "text": " হালো আমি রল বলসো",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:03",
+        "end": "00:00:06",
+        "speaker": "Speaker B",
+        "text": " এতো আছি",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:06",
+        "end": "00:00:08",
+        "speaker": "Speaker B",
+        "text": " এই চোল সিন তো",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:08",
+        "end": "00:00:10",
+        "speaker": "Speaker B",
+        "text": " মতো কাল কো মান্লানে শে একটা খেলা ছিলো",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:10",
+        "end": "00:00:13",
+        "speaker": "Speaker B",
+        "text": " আমি বাস্ততর কারণে খেলাটা দিকে বানি নাই",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:13",
+        "end": "00:00:18",
+        "speaker": "Speaker B",
+        "text": " তো আমি তো জানি যে তুমি খেলার তুমি কি ধরণের তুমি আশক্তির আকো",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:18",
+        "end": "00:00:48",
+        "speaker": "Speaker B",
+        "text": " কেলার ক্ষেয়ে স্যুয়ে তুমি সব কিছোয়ে তুমি ছেনের আকর সংগ্বাদ দেয়পারে তুমি ফালোকেনে জন্যে আমি কিটো ভিষ্করিত ফ�",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:48",
+        "end": "00:01:18",
+        "speaker": "Speaker B",
+        "text": " আছে আছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:29",
+        "end": "00:01:55",
+        "speaker": "Speaker B",
+        "text": " আছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:59",
+        "end": "00:02:29",
+        "speaker": "Speaker B",
+        "text": " ক্ষেলে ক্ষেলে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:29",
+        "end": "00:02:57",
+        "speaker": "Speaker B",
+        "text": " মোষতে ভেড়িছি, আছেয়া ত্মি হয়নে ভালো এখান হার উদ্যার্তেন হয়নে কি অতনত তোর্ল লোকু।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:57",
+        "end": "00:03:04",
+        "speaker": "Speaker B",
+        "text": " কোলো আছানাছিতু আমাকে কে মেন কোলো আমাকে এতো থালাটে কোলো পিশোয়ে জানান উশ্রেনো",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:04",
+        "end": "00:03:06",
+        "speaker": "Speaker B",
+        "text": " কিকাসে তাও লোতু মাস্যাতে পোডিট একপাউন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

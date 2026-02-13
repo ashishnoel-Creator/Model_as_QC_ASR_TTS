@@ -1,0 +1,137 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:02",
+        "speaker": "Speaker A",
+        "text": " হলো কাশেম বাই কে আস্তা?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:02",
+        "end": "00:00:04",
+        "speaker": "Speaker B",
+        "text": " যী বাই বলন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:04",
+        "end": "00:00:09",
+        "speaker": "Speaker A",
+        "text": " বাই শুন্লাম আপনে নাকি বিগত আই পাজ বস্তদ দেরা মুর্গির খামার করতাছেন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:09",
+        "end": "00:00:14",
+        "speaker": "Speaker B",
+        "text": " হে হে হে তো কী ভাবে সহাজি করি করি আপ করত্তে আবার আপনে কে করতে চাই",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:14",
+        "end": "00:00:18",
+        "speaker": "Speaker A",
+        "text": " আমনি মুর্গির ফার্মের এইআ করতে চাই, ব্বেভ্যাকরতে চাই",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:18",
+        "end": "00:00:22",
+        "speaker": "Speaker A",
+        "text": " আমন বাপ্সি যা করেন, আপনে তকায় কিসু এই যা নিই",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:22",
+        "end": "00:00:33",
+        "speaker": "Speaker A",
+        "text": " কি ধরনের আপনি আইডিযা চাতে কি ধরনের আপনি আপনি কন ডা করে না",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:33",
+        "end": "00:01:03",
+        "speaker": "Speaker A",
+        "text": " আমি হচ্ছে যামি তো অনেন কুলায় একসাতে করি দিছি জার্মা প্রিলেক্ত পারে আমি তে দেশি প্লাস ইজে ফার্মের এই সাধা কুলা মি�",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:03",
+        "end": "00:01:56",
+        "speaker": "Speaker B",
+        "text": "",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:56",
+        "end": "00:02:01",
+        "speaker": "Speaker B",
+        "text": " আপনি আর কি জন্তে সানি দেপ্ষনিমি?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:01",
+        "end": "00:02:31",
+        "speaker": "Speaker B",
+        "text": " মানে এটা করাত জনো কিকি লাগে আন মানে কোনো পরশিখন লাগে বা আমি কি টাইপের মুর্গি মানে দেশি তো করন দেশির বিত্যে তো কিছু ",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:31",
+        "end": "00:02:35",
+        "speaker": "Speaker B",
+        "text": " কাগস পর্ছ দিবে কি ভাবে করবেন সে প্লেনিঙের কাগস পর্ছ দিবে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:35",
+        "end": "00:02:37",
+        "speaker": "Speaker A",
+        "text": " আপতে কি ভর্তে হয়ে তে আমার ?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:37",
+        "end": "00:02:43",
+        "speaker": "Speaker B",
+        "text": " ভৃতে হয়ে তে হয়ে নাপে যে গিয়ে আপতে যে প্রা ওফিসার আছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:43",
+        "end": "00:03:03",
+        "speaker": "Speaker B",
+        "text": " সে ওফিসারে সাথে বা কর্ম করতে আসে সে কর্ম করতে সাথে যে কথা মন্যেন যাপনে এরকুম এরকুম পান দিতে চাচ্ছেন তো উনাড়ায় আ",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]

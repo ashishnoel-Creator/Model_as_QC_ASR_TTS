@@ -1,0 +1,164 @@
+[
+    {
+        "start": "00:00:00",
+        "end": "00:00:03",
+        "speaker": "Speaker A",
+        "text": " হলো আপনি কি ব্রাগ্ বেংক থেকে বলছেন?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:03",
+        "end": "00:00:08",
+        "speaker": "Speaker B",
+        "text": " হলো জি আমি ব্রাগ্ বেংক থেকে বলছেন আপনার কি সাজগিতে করতে পারে বলনি?",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:08",
+        "end": "00:00:38",
+        "speaker": "Speaker B",
+        "text": " আপনাদের ব্যাক্যেয়ে আমার একটা একাউন্ট আসে তো আমার কাসে এক লাক সাকার সে আমি চাতে যে এটাকে আমি আরো একটা এবং করতে আ স�",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:00:38",
+        "end": "00:01:08",
+        "speaker": "Speaker B",
+        "text": " সেভিংস করতে চাছেন সেটা হচ্ছে জন্যান আসলে আসলে তিক করনে আমি চাই লেটা এক মাস পরে ও এড্রো করতে বাড়ে আবার দুই মাস পরে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:08",
+        "end": "00:01:45",
+        "speaker": "Speaker B",
+        "text": "",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:45",
+        "end": "00:01:47",
+        "speaker": "Speaker A",
+        "text": " আছা তাওলে এক মাস পরে এটা নিলে কেমান হবে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:47",
+        "end": "00:01:54",
+        "speaker": "Speaker B",
+        "text": " আমাস পরে নিলে আপনার জিহতো একটা টেমপোরারি সেবিংস তো এটমপোরারি সেবিংস কেছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:01:54",
+        "end": "00:02:10",
+        "speaker": "Speaker B",
+        "text": " আপনা এক লাক টাকে সেবিংজ রাখে ছেন, সেকেছে আপনা এক লাক টাকে করে মাস্য লাপ পাবের।",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:10",
+        "end": "00:02:12",
+        "speaker": "Speaker A",
+        "text": " এখাজার টাকা এক লাকে যে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:12",
+        "end": "00:02:18",
+        "speaker": "Speaker A",
+        "text": " আছা আমি যোদি মাশের অধ্যকে জাই আমি আরো টাকা বারাইতে জাই তখন",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:18",
+        "end": "00:02:22",
+        "speaker": "Speaker B",
+        "text": " আপনি আপনি মাশের অধ্যেকে গিয়ে তাহলে আরো টাকা বালাতে চান",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:22",
+        "end": "00:02:29",
+        "speaker": "Speaker B",
+        "text": " তাহলে সেখেছে হচ্ছে আপনা টাকাটা আপনার ব্রাগ ব্রাগ ব্রাগের আকাউন্টে মধে ডেপসিট করেবের",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:29",
+        "end": "00:02:59",
+        "speaker": "Speaker B",
+        "text": " তারপোর হচ্ছে আপনি call center কল দের বলেন আপনি হচ্ছে আরো 50,000 টাকার মতো বা 5000 টাকার মতো আপনি হচ্ছে আপনা savings টা upgrade করতে চাইতেছেন বা savings এ এট ক�",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:02:59",
+        "end": "00:03:02",
+        "speaker": "Speaker B",
+        "text": " একান তে কে আরি কাউন করে শুডো হবু",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:02",
+        "end": "00:03:05",
+        "speaker": "Speaker A",
+        "text": " তাহলে কাল কে আমি আপনাদের অফিসে আইশা",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:05",
+        "end": "00:03:08",
+        "speaker": "Speaker A",
+        "text": " বিস্তারি তো বাকি কথাবার তা বুলির ঠিকাছে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:08",
+        "end": "00:03:09",
+        "speaker": "Speaker B",
+        "text": " তিগাস স্বালোকে",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    },
+    {
+        "start": "00:03:09",
+        "end": "00:03:11",
+        "speaker": "Speaker A",
+        "text": " দনোলাত",
+        "emotion": "neutral",
+        "language": "BEN",
+        "end_of_speech": false
+    }
+]
